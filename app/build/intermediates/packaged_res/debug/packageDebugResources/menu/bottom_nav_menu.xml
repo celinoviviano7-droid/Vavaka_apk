@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/prayersFragment"
+        android:icon="@drawable/ic_book"
+        android:title="@string/nav_prayers"/>
+
+    <item
+        android:id="@+id/timerFragment"
+        android:icon="@drawable/ic_timer"
+        android:title="@string/nav_meditation"/>
+
+    <item
+        android:id="@+id/journalFragment"
+        android:icon="@drawable/ic_journal"
+        android:title="@string/nav_journal"/>
+
+    <item
+        android:id="@+id/remindersFragment"
+        android:icon="@drawable/ic_bell"
+        android:title="@string/nav_reminders"/>
+
+    <item
+        android:id="@+id/mediaFragment"
+        android:icon="@android:drawable/ic_menu_slideshow"
+        android:title="@string/nav_media"/>
+
+</menu>

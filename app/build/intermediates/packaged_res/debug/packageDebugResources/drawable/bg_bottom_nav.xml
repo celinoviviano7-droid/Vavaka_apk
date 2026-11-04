@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Ombre ou bordure très fine en haut -->
+    <item>
+        <shape>
+            <solid android:color="#22B68D40" />
+            <corners
+                android:topLeftRadius="24dp"
+                android:topRightRadius="24dp" />
+        </shape>
+    </item>
+    <!-- Fond principal décalé de 1dp vers le bas pour laisser apparaître la bordure -->
+    <item android:top="1dp">
+        <shape>
+            <solid android:color="@color/surface" />
+            <corners
+                android:topLeftRadius="24dp"
+                android:topRightRadius="24dp" />
+        </shape>
+    </item>
+</layer-list>

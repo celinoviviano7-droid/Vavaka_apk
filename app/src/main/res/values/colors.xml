@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- PALETTE PRINCIPALE : Sérénité & Tradition -->
+    <color name="white_ivory">#F9F7F2</color> <!-- Fond principal -->
+    <color name="pure_white">#FFFFFF</color>   <!-- Surfaces (Cartes, BottomNav) -->
+    <color name="deep_blue">#2C3E50</color>    <!-- Identité (Toolbar, Texte primaire) -->
+    <color name="liturgical_gold">#B68D40</color> <!-- Accents précieux -->
+
+    <!-- NUANCES DE TEXTE (Basées sur le Bleu Nuit pour la concordance) -->
+    <color name="text_primary">#2C3E50</color>
+    <color name="text_secondary">#5F7182</color> <!-- Bleu-gris (plus harmonieux que le gris pur) -->
+    <color name="text_on_dark">#FFFFFF</color>
+
+    <!-- DIVISEURS ET BORDURES (Subtils) -->
+    <color name="divider_color">#E0DBCF</color> <!-- Ivoire sombre pour les bordures fines -->
+    <color name="nav_indicator">#1AB68D40</color>
+    <color name="nav_ripple">#26B68D40</color>
+
+    <!-- COULEURS DE NAVIGATION -->
+    <color name="nav_selected">@color/liturgical_gold</color>
+    <color name="nav_unselected">@color/text_secondary</color>
+
+    <!-- STANDARDS ANDROID -->
+    <color name="colorPrimary">@color/deep_blue</color>
+    <color name="colorPrimaryDark">#1A252F</color>
+    <color name="colorAccent">@color/liturgical_gold</color>
+
+    <!-- ALIAS DE COMPATIBILITÉ (Pointent vers la nouvelle hiérarchie) -->
+    <color name="background">@color/white_ivory</color>
+    <color name="surface">@color/pure_white</color> <!-- Les cartes se détachent maintenant du fond -->
+    <color name="or">@color/liturgical_gold</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- COULEURS LITURGIQUES (Restent constantes) -->
+    <color name="liturgy_green">#2E7D32</color>
+    <color name="liturgy_violet">#6A1B9A</color>
+    <color name="liturgy_red">#C62828</color>
+    <color name="liturgy_white">#F5F5F5</color> <!-- Blanc cassé pour visibilité sur fond ivoire -->
+    <color name="liturgy_gold">@color/liturgical_gold</color>
+
+    <!-- CALENDRIER (Thème Bleu Sacré pour visibilité du blanc) -->
+    <color name="calendar_background">#1A252F</color> <!-- Bleu Nuit Profond -->
+    <color name="calendar_surface">#2C3E50</color>    <!-- Bleu Nuit Intermédiaire -->
+    <color name="calendar_text">#FFFFFF</color>       <!-- Dates en Blanc (Visibilité maximale) -->
+    <color name="calendar_text_secondary">#AAB7B8</color> <!-- Jours de la semaine -->
+    <color name="calendar_gold">@color/liturgical_gold</color>
+</resources>

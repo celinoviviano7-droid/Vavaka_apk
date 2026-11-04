@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-mergeDebugResources-50:/layout/fragment_timer.xml",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/layout/fragment_timer.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-mergeDebugResources-50:/layout/fragment_journal.xml",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/layout/fragment_journal.xml"
+    },
+    {
+        "merged": "com.priereapp-mergeDebugResources-50:/layout/activity_main.xml",
+        "source": "com.priereapp-main-53:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-mergeDebugResources-50:/layout/fragment_reminders.xml",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/layout/fragment_reminders.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-mergeDebugResources-50:/layout/item_reminder.xml",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/layout/item_reminder.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-mergeDebugResources-50:/layout/activity_main.xml",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-mergeDebugResources-50:/layout/item_journal.xml",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/layout/item_journal.xml"
+    }
+]

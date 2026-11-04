@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vavaka</string>
+    <string name="menu_rating">Évaluez-nous</string>
+    <string name="menu_help">Aide &amp; commentaires</string>
+    <string name="menu_about">À propos</string>
+
+    <!-- Media -->
+    <string name="media_title">Radio &amp; TV</string>
+    <string name="don_bosco_title">Radio Don Bosco (93.4 FM)</string>
+    <string name="don_bosco_desc">La radio catholique de Madagascar.</string>
+    <string name="btn_play_don_bosco">▶ Écouter Don Bosco</string>
+    <string name="faniry_title">Radio Faniry Maria</string>
+    <string name="faniry_desc">Radio catholique d\'Antsiranana.</string>
+    <string name="btn_play_faniry">▶ Écouter Radio Faniry</string>
+    <string name="vatican_title">Radio Vatican (Français)</string>
+    <string name="vatican_desc">Écoutez la parole du Pape et les actualités de l\'Église.</string>
+    <string name="btn_play_vatican">▶ Écouter en direct</string>
+    <string name="video_tv_title">Vidéos &amp; TV</string>
+    <string name="kto_tv_title">KTO TV (Direct)</string>
+    <string name="btn_watch_tv">📺 Regarder le direct</string>
+
+    <string name="btn_stop_vatican">⏸ Arrêter Vatican</string>
+    <string name="btn_loading_vatican">⏳ Chargement Vatican...</string>
+    <string name="btn_listen_vatican">▶ Écouter Radio Vatican</string>
+    <string name="btn_stop_don_bosco">⏸ Arrêter Don Bosco</string>
+    <string name="btn_loading_don_bosco">⏳ Chargement Don Bosco...</string>
+    <string name="btn_listen_don_bosco">▶ Écouter Don Bosco</string>
+    <string name="btn_stop_faniry">⏸ Arrêter Faniry Maria</string>
+    <string name="btn_loading_faniry">⏳ Chargement Faniry...</string>
+    <string name="btn_listen_faniry">▶ Écouter Radio Faniry</string>
+    <string name="toast_unstable_stream">Flux instable, reconnexion...</string>
+
+    <!-- Prayers -->
+    <string name="search_hint">Rechercher une prière...</string>
+    <string name="chemin_de_croix">Chemin de Croix</string>
+    <string name="verse_of_day_prefix">📖 Verset du jour — %1$s</string>
+    <string name="no_prayer_found">Aucune prière trouvée pour « %1$s »</string>
+    <string name="read_full_prayer">▼ Lire la prière complète</string>
+    <string name="collapse_prayer">▲ Réduire</string>
+
+    <string name="verse_ref">Philippiens 4:6</string>
+    <string name="verse_content">« Ne vous inquiétez de rien ; mais en toute chose faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâces. »</string>
+
+    <string name="prayer_1_title">Notre Père</string>
+    <string name="prayer_1_cat">Prière de base</string>
+    <string name="prayer_1_text">Notre Père, qui es aux cieux, que ton nom soit sanctifié, que ton règne vienne, que ta volonté soit faite sur la terre comme au ciel. Donne-nous aujourd\'hui notre pain de ce jour. Pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés. Et ne nous laisse pas entrer en tentation, mais délivre-nous du Mal. Car c\'est à toi qu\'appartiennent le règne, la puissance et la gloire, pour les siècles des siècles. Amen.</string>
+
+    <string name="prayer_2_title">Je vous salue Marie</string>
+    <string name="prayer_2_cat">Prière à Marie</string>
+    <string name="prayer_2_text">Je vous salue Marie, pleine de grâce ; le Seigneur est avec vous. Vous êtes bénie entre toutes les femmes et Jésus, le fruit de vos entrailles, est béni. Sainte Marie, Mère de Dieu, priez pour nous pauvres pécheurs, maintenant et à l\'heure de notre mort. Amen.</string>
+
+    <string name="prayer_3_title">Gloire au Père</string>
+    <string name="prayer_3_cat">Doxologie</string>
+    <string name="prayer_3_text">Gloire au Père, et au Fils, et au Saint-Esprit. Comme il était au commencement, maintenant et toujours, et dans les siècles des siècles. Amen.</string>
+
+    <string name="prayer_4_title">Acte de contrition</string>
+    <string name="prayer_4_cat">Pénitence</string>
+    <string name="prayer_4_text">Mon Dieu, j\'ai un très grand regret de vous avoir offensé parce que vous êtes infiniment bon et que le péché vous déplaît. Je prends la ferme résolution, avec le secours de votre sainte grâce, de ne plus vous offenser et de faire pénitence. Amen.</string>
+
+    <string name="prayer_5_title">Prière du matin</string>
+    <string name="prayer_5_cat">Quotidien</string>
+    <string name="prayer_5_text">Seigneur, en ce nouveau jour que tu me donnes, je te remercie pour la vie, la santé et ta fidèle présence. Guide mes pas, éclaire mon esprit et remplis mon cœur de ta paix. Que tout ce que je ferai aujourd\'hui te soit agréable. Amen.</string>
+
+    <string name="prayer_6_title">Prière du soir</string>
+    <string name="prayer_6_cat">Quotidien</string>
+    <string name="prayer_6_text">Père céleste, je te remercie pour cette journée. Pardonne mes faiblesses, protège-moi cette nuit et veille sur ma famille. Dans le silence, je me confie à toi. Que tes anges gardent mon sommeil. Amen.</string>
+
+    <string name="prayer_7_title">Acte de Foi</string>
+    <string name="prayer_7_cat">Vertus théologales</string>
+    <string name="prayer_7_text">Mon Dieu, je crois fermement toutes les vérités que vous avez révélées et que vous nous enseignez par votre sainte Église, parce que vous êtes la vérité même et que vous ne pouvez ni vous tromper ni nous tromper. Amen.</string>
+
+    <string name="prayer_8_title">Acte d\'Espérance</string>
+    <string name="prayer_8_cat">Vertus théologales</string>
+    <string name="prayer_8_text">Mon Dieu, j\'espère avec une ferme confiance que vous me donnerez, par les mérites de Jésus-Christ, votre grâce en ce monde et le bonheur éternel dans l\'autre, parce que vous l\'avez promis et que vous êtes souverainement fidèle. Amen.</string>
+
+    <string name="prayer_9_title">Acte de Charité</string>
+    <string name="prayer_9_cat">Vertus théologales</string>
+    <string name="prayer_9_text">Mon Dieu, je vous aime de tout mon cœur et par-dessus toutes choses, parce que vous êtes infiniment bon et infiniment aimable, et j\'aime mon prochain comme moi-même pour l\'amour de vous. Amen.</string>
+
+    <!-- Toolbar -->
+    <string name="desc_search">Rechercher</string>
+    <string name="desc_calendar">Calendrier</string>
+    <!-- Bottom Nav -->
+    <string name="nav_prayers">Vavaka</string>
+    <string name="nav_meditation">Méditation</string>
+    <string name="nav_journal">Journal</string>
+    <string name="nav_reminders">Rappels</string>
+    <string name="nav_media">Média</string>
+
+    <!-- Timer -->
+    <string name="timer_title">Minuteur de méditation</string>
+    <string name="timer_5min">5 min</string>
+    <string name="timer_10min">10 min</string>
+    <string name="timer_15min">15 min</string>
+    <string name="timer_20min">20 min</string>
+    <string name="timer_30min">30 min</string>
+    <string name="timer_status_ready">Prêt</string>
+    <string name="timer_status_running">En prière…</string>
+    <string name="timer_status_paused">En pause</string>
+    <string name="timer_status_finished">🙏 Amen !</string>
+    <string name="btn_timer_reset">↺ Réinitialiser</string>
+    <string name="btn_timer_start">▶ Commencer</string>
+    <string name="btn_timer_resume">▶ Reprendre</string>
+    <string name="btn_timer_pause">⏸ Pause</string>
+    <string name="btn_timer_finished">✓ Terminé</string>
+    <string name="timer_suggestion_title">💡 Suggestion de méditation</string>
+    <string name="timer_suggestion_text">Commencez par respirer profondément. Lisez lentement un psaume, laissez chaque mot résonner dans votre cœur. Parlez à Dieu comme à un ami proche.</string>
+
+    <!-- Journal -->
+    <string name="journal_title">Journal de prière</string>
+    <string name="journal_hint">Écrivez vos intentions de prière...</string>
+    <string name="btn_journal_save">✓ Enregistrer cette entrée</string>
+    <string name="journal_empty_state">Vos intentions de prière apparaîtront ici</string>
+    <string name="dialog_delete_title">Confirmation</string>
+    <string name="dialog_delete_message">Voulez-vous vraiment supprimer cette entrée ?</string>
+    <string name="toast_journal_saved">Entrée enregistrée 🙏</string>
+    <string name="journal_date_format">\'le\' dd/MM/yyyy \'à\' HH:mm</string>
+
+    <!-- Reminders -->
+    <string name="reminders_title">Horaires de prière</string>
+    <string name="reminders_info">ℹ️ Activez les rappels pour recevoir des notifications aux heures de prière</string>
+    <string name="toast_notifications_disabled">Les notifications sont désactivées</string>
+    <string name="notif_channel_name">Rappels de prière</string>
+    <string name="notif_channel_desc">Notifications pour les heures de prière</string>
+    <string name="notif_title">🙏 Heure de prière</string>
+    <string name="reminder_morning">Prière du matin</string>
+    <string name="reminder_angelus">Angélus du midi</string>
+    <string name="reminder_rosary">Chapelet</string>
+    <string name="reminder_evening">Prière du soir</string>
+    <string name="reminder_bible">Lecture biblique</string>
+    <string name="reminder_default">Prière</string>
+
+    <!-- Main Activity -->
+    <string name="toast_play_store">Redirection vers le Play Store...</string>
+    <string name="toast_help">Ouverture de l\'aide...</string>
+    <string name="about_developer">Développeur :</string>
+    <string name="btn_close">Fermer</string>
+    <string name="btn_yes">Oui</string>
+    <string name="btn_no">Non</string>
+    <string name="menu_language">Langue</string>
+    <string name="lang_fr">Français</string>
+    <string name="lang_mg">Malagasy</string>
+
+    <!-- Calendar -->
+    <string name="desc_today">Aujourd\'hui</string>
+    <string name="error_loading">Erreur de chargement</string>
+    <string name="btn_retry">Réessayer</string>
+    <string name="gospel_title">📖 Évangile du jour</string>
+    <string name="day_mon">L</string>
+    <string name="day_tue">M</string>
+    <string name="day_wed">M</string>
+    <string name="day_thu">J</string>
+    <string name="day_fri">V</string>
+    <string name="day_sat">S</string>
+    <string name="day_sun">D</string>
+
+    <string name="calendar_picker_title">Sélectionner une date</string>
+    <string name="error_connexion">Erreur de connexion (Échec après %1$d tentatives)</string>
+    <string name="liturgy_color_green">Vert (Temps Ordinaire)</string>
+    <string name="liturgy_color_violet">Violet (Avent / Carême)</string>
+    <string name="liturgy_color_red">Rouge (Martyrs / Esprit Saint)</string>
+    <string name="liturgy_color_white">Blanc (Fêtes / Solennités)</string>
+    <string name="liturgy_loading">Récupération des données liturgiques...</string>
+    <string name="share_via">Partager via</string>
+    <string name="share_subject">Détails Liturgiques - %1$s</string>
+    <string name="share_body_prefix">📅 *Liturgie du %1$s*</string>
+    <string name="share_body_rank">📍 Rang : %1$s</string>
+    <string name="share_body_color">🎨 Couleur : %1$s</string>
+    <string name="share_body_footer">Partagé via l\'application Vavaka 🙏</string>
+    <string name="loading_text">Chargement...</string>
+    <string name="calendar_date_pattern">EEEE d MMMM yyyy</string>
+</resources>

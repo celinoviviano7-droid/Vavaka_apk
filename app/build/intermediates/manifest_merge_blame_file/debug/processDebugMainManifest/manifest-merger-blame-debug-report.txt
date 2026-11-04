@@ -1,0 +1,185 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.priereapp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+11-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:4:5-79
+11-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:4:22-76
+12    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+12-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:5:5-77
+12-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:5:22-74
+13    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+13-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:6:5-81
+13-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:6:22-78
+14    <uses-permission android:name="android.permission.VIBRATE" />
+14-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:7:5-66
+14-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:7:22-63
+15    <uses-permission android:name="android.permission.INTERNET" />
+15-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:8:5-67
+15-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:8:22-64
+16    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+16-->[androidx.media3:media3-exoplayer:1.2.0] /home/ceogreen/.gradle/caches/transforms-4/af3330f52f0cd64c3cdf66b4ec3b3b7d/transformed/media3-exoplayer-1.2.0/AndroidManifest.xml:22:5-79
+16-->[androidx.media3:media3-exoplayer:1.2.0] /home/ceogreen/.gradle/caches/transforms-4/af3330f52f0cd64c3cdf66b4ec3b3b7d/transformed/media3-exoplayer-1.2.0/AndroidManifest.xml:22:22-76
+17
+18    <permission
+18-->[androidx.core:core:1.13.1] /home/ceogreen/.gradle/caches/transforms-4/e5573ab6cb36b0df23956285ab737af4/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+19        android:name="com.priereapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+19-->[androidx.core:core:1.13.1] /home/ceogreen/.gradle/caches/transforms-4/e5573ab6cb36b0df23956285ab737af4/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+20        android:protectionLevel="signature" />
+20-->[androidx.core:core:1.13.1] /home/ceogreen/.gradle/caches/transforms-4/e5573ab6cb36b0df23956285ab737af4/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+21
+22    <uses-permission android:name="com.priereapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+22-->[androidx.core:core:1.13.1] /home/ceogreen/.gradle/caches/transforms-4/e5573ab6cb36b0df23956285ab737af4/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+22-->[androidx.core:core:1.13.1] /home/ceogreen/.gradle/caches/transforms-4/e5573ab6cb36b0df23956285ab737af4/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+23
+24    <application
+24-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:10:5-37:19
+25        android:allowBackup="true"
+25-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:11:9-35
+26        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+26-->[androidx.core:core:1.13.1] /home/ceogreen/.gradle/caches/transforms-4/e5573ab6cb36b0df23956285ab737af4/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+27        android:debuggable="true"
+28        android:extractNativeLibs="false"
+29        android:icon="@mipmap/ic_launcher"
+29-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:12:9-43
+30        android:label="@string/app_name"
+30-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:13:9-41
+31        android:roundIcon="@mipmap/ic_launcher_round"
+31-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:14:9-54
+32        android:supportsRtl="true"
+32-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:15:9-35
+33        android:testOnly="true"
+34        android:theme="@style/Theme.PriereApp"
+34-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:17:9-47
+35        android:usesCleartextTraffic="true" >
+35-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:16:9-44
+36        <activity
+36-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:19:9-27:20
+37            android:name="com.priereapp.MainActivity"
+37-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:20:13-41
+38            android:exported="true"
+38-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:21:13-36
+39            android:windowSoftInputMode="adjustResize" >
+39-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:22:13-55
+40            <intent-filter>
+40-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:23:13-26:29
+41                <action android:name="android.intent.action.MAIN" />
+41-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:24:17-69
+41-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:24:25-66
+42
+43                <category android:name="android.intent.category.LAUNCHER" />
+43-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:25:17-77
+43-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:25:27-74
+44            </intent-filter>
+45        </activity>
+46
+47        <receiver
+47-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:29:9-35:20
+48            android:name="com.priereapp.reminders.AlarmReceiver"
+48-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:30:13-52
+49            android:exported="true" >
+49-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:31:13-36
+50            <intent-filter>
+50-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:32:13-34:29
+51                <action android:name="android.intent.action.BOOT_COMPLETED" />
+51-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:33:17-79
+51-->/home/ceogreen/Downloads/PriereApp/app/src/main/AndroidManifest.xml:33:25-76
+52            </intent-filter>
+53        </receiver>
+54
+55        <provider
+55-->[androidx.emoji2:emoji2:1.2.0] /home/ceogreen/.gradle/caches/transforms-4/dc70191337685774514dc095bedb82ed/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+56            android:name="androidx.startup.InitializationProvider"
+56-->[androidx.emoji2:emoji2:1.2.0] /home/ceogreen/.gradle/caches/transforms-4/dc70191337685774514dc095bedb82ed/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+57            android:authorities="com.priereapp.androidx-startup"
+57-->[androidx.emoji2:emoji2:1.2.0] /home/ceogreen/.gradle/caches/transforms-4/dc70191337685774514dc095bedb82ed/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+58            android:exported="false" >
+58-->[androidx.emoji2:emoji2:1.2.0] /home/ceogreen/.gradle/caches/transforms-4/dc70191337685774514dc095bedb82ed/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+59            <meta-data
+59-->[androidx.emoji2:emoji2:1.2.0] /home/ceogreen/.gradle/caches/transforms-4/dc70191337685774514dc095bedb82ed/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+60                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+60-->[androidx.emoji2:emoji2:1.2.0] /home/ceogreen/.gradle/caches/transforms-4/dc70191337685774514dc095bedb82ed/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+61                android:value="androidx.startup" />
+61-->[androidx.emoji2:emoji2:1.2.0] /home/ceogreen/.gradle/caches/transforms-4/dc70191337685774514dc095bedb82ed/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+62            <meta-data
+62-->[androidx.lifecycle:lifecycle-process:2.7.0] /home/ceogreen/.gradle/caches/transforms-4/22d4f86ef3a125bcc16fce46f3215fba/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+63                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+63-->[androidx.lifecycle:lifecycle-process:2.7.0] /home/ceogreen/.gradle/caches/transforms-4/22d4f86ef3a125bcc16fce46f3215fba/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+64                android:value="androidx.startup" />
+64-->[androidx.lifecycle:lifecycle-process:2.7.0] /home/ceogreen/.gradle/caches/transforms-4/22d4f86ef3a125bcc16fce46f3215fba/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+65            <meta-data
+65-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+66                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+66-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+67                android:value="androidx.startup" />
+67-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+68        </provider>
+69
+70        <uses-library
+70-->[androidx.window:window:1.0.0] /home/ceogreen/.gradle/caches/transforms-4/eaa70582aa8d9ce36eafb236a811e269/transformed/window-1.0.0/AndroidManifest.xml:25:9-27:40
+71            android:name="androidx.window.extensions"
+71-->[androidx.window:window:1.0.0] /home/ceogreen/.gradle/caches/transforms-4/eaa70582aa8d9ce36eafb236a811e269/transformed/window-1.0.0/AndroidManifest.xml:26:13-54
+72            android:required="false" />
+72-->[androidx.window:window:1.0.0] /home/ceogreen/.gradle/caches/transforms-4/eaa70582aa8d9ce36eafb236a811e269/transformed/window-1.0.0/AndroidManifest.xml:27:13-37
+73        <uses-library
+73-->[androidx.window:window:1.0.0] /home/ceogreen/.gradle/caches/transforms-4/eaa70582aa8d9ce36eafb236a811e269/transformed/window-1.0.0/AndroidManifest.xml:28:9-30:40
+74            android:name="androidx.window.sidecar"
+74-->[androidx.window:window:1.0.0] /home/ceogreen/.gradle/caches/transforms-4/eaa70582aa8d9ce36eafb236a811e269/transformed/window-1.0.0/AndroidManifest.xml:29:13-51
+75            android:required="false" />
+75-->[androidx.window:window:1.0.0] /home/ceogreen/.gradle/caches/transforms-4/eaa70582aa8d9ce36eafb236a811e269/transformed/window-1.0.0/AndroidManifest.xml:30:13-37
+76
+77        <service
+77-->[androidx.room:room-runtime:2.6.1] /home/ceogreen/.gradle/caches/transforms-4/6d8af28f028d1023e5f2403347894ee4/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+78            android:name="androidx.room.MultiInstanceInvalidationService"
+78-->[androidx.room:room-runtime:2.6.1] /home/ceogreen/.gradle/caches/transforms-4/6d8af28f028d1023e5f2403347894ee4/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+79            android:directBootAware="true"
+79-->[androidx.room:room-runtime:2.6.1] /home/ceogreen/.gradle/caches/transforms-4/6d8af28f028d1023e5f2403347894ee4/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+80            android:exported="false" />
+80-->[androidx.room:room-runtime:2.6.1] /home/ceogreen/.gradle/caches/transforms-4/6d8af28f028d1023e5f2403347894ee4/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+81
+82        <receiver
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+83            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+84            android:directBootAware="false"
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+85            android:enabled="true"
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+86            android:exported="true"
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+87            android:permission="android.permission.DUMP" >
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+88            <intent-filter>
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+89                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+90            </intent-filter>
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+92                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+93            </intent-filter>
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+95                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+96            </intent-filter>
+97            <intent-filter>
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+98                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ceogreen/.gradle/caches/transforms-4/3dbcab4b0bf0b80389f42e37bdf57573/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+99            </intent-filter>
+100        </receiver>
+101    </application>
+102
+103</manifest>

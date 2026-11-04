@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F8F8FC</color>
+    <color name="nav_selected">#534AB7</color>
+    <color name="nav_unselected">#888880</color>
+    <color name="purple_200">#AFA9EC</color>
+    <color name="purple_50">#EEEDFE</color>
+    <color name="purple_500">#7F77DD</color>
+    <color name="purple_700">#534AB7</color>
+    <color name="purple_900">#26215C</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#666680</color>
+    <string name="app_name">Ma Prière</string>
+    <string name="menu_about">À propos</string>
+    <string name="menu_help">Aide &amp; commentaires</string>
+    <string name="menu_rating">Évaluez-nous</string>
+    <style name="DurationButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">36dp</item>
+        <item name="android:layout_marginEnd">4dp</item>
+        <item name="strokeColor">@color/purple_200</item>
+        <item name="android:textColor">@color/purple_700</item>
+        <item name="android:textSize">12sp</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+    </style>
+    <style name="OutlineButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="strokeColor">@color/purple_700</item>
+        <item name="android:textColor">@color/purple_700</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+    <style name="PrimaryButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="backgroundTint">@color/purple_700</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+    <style name="Theme.PriereApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_700</item>
+        <item name="colorPrimaryVariant">@color/purple_900</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/purple_500</item>
+        <item name="android:statusBarColor">@color/purple_900</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>

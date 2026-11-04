@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fond du cercle de progression -->
+    <item android:id="@android:id/background">
+        <shape android:shape="ring"
+            android:innerRadiusRatio="2.8"
+            android:thicknessRatio="12"
+            android:useLevel="false">
+            <!-- Bleu Nuit très subtil (10% d'opacité) pour la "Sérénité" -->
+            <solid android:color="#1A2C3E50"/>
+        </shape>
+    </item>
+
+    <!-- Barre de progression -->
+    <item android:id="@android:id/progress">
+        <rotate android:fromDegrees="270" android:toDegrees="270">
+            <shape android:shape="ring"
+                android:innerRadiusRatio="2.8"
+                android:thicknessRatio="12"
+                android:useLevel="true">
+                <!-- Or mat pour la "Tradition" -->
+                <solid android:color="@color/liturgical_gold"/>
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

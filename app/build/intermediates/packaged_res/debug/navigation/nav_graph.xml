@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/prayersFragment">
+
+    <fragment
+        android:id="@+id/prayersFragment"
+        android:name="com.priereapp.prayers.PrayersFragment"
+        android:label="Prières"/>
+
+    <fragment
+        android:id="@+id/timerFragment"
+        android:name="com.priereapp.timer.TimerFragment"
+        android:label="Méditation"/>
+
+    <fragment
+        android:id="@+id/journalFragment"
+        android:name="com.priereapp.journal.JournalFragment"
+        android:label="Journal"/>
+
+    <fragment
+        android:id="@+id/remindersFragment"
+        android:name="com.priereapp.reminders.RemindersFragment"
+        android:label="Rappels"/>
+
+</navigation>

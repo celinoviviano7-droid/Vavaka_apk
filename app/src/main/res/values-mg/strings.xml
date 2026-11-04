@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vavaka</string>
+    <string name="menu_rating">Valio izahay</string>
+    <string name="menu_help">Fanampiana &amp; fanamarihana</string>
+    <string name="menu_about">Momba ny app</string>
+
+    <!-- Media -->
+    <string name="media_title">Radio &amp; TV</string>
+    <string name="don_bosco_title">Radio Don Bosco (93.4 FM)</string>
+    <string name="don_bosco_desc">Ny radio katolika eto Madagasikara.</string>
+    <string name="btn_play_don_bosco">▶ Hihaino an\'i Don Bosco</string>
+    <string name="faniry_title">Radio Faniry Maria</string>
+    <string name="faniry_desc">Radio katolika any Antsiranana.</string>
+    <string name="btn_play_faniry">▶ Hihaino ny Radio Faniry</string>
+    <string name="vatican_title">Radio Vatican (Frantsay)</string>
+    <string name="vatican_desc">Henoy ny tenin\'ny Papa sy ny vaovaon\'ny Fiangonana.</string>
+    <string name="btn_play_vatican">▶ Hihaino mivantana</string>
+    <string name="video_tv_title">Vidio &amp; TV</string>
+    <string name="kto_tv_title">KTO TV (Mivantana)</string>
+    <string name="btn_watch_tv">📺 Hijery mivantana</string>
+
+    <string name="btn_stop_vatican">⏸ Hajanona Vatican</string>
+    <string name="btn_loading_vatican">⏳ Eo am-pikarakarana Vatican...</string>
+    <string name="btn_listen_vatican">▶ Hihaino ny Radio Vatican</string>
+    <string name="btn_stop_don_bosco">⏸ Hajanona Don Bosco</string>
+    <string name="btn_loading_don_bosco">⏳ Eo am-pikarakarana Don Bosco...</string>
+    <string name="btn_listen_don_bosco">▶ Hihaino an\'i Don Bosco</string>
+    <string name="btn_stop_faniry">⏸ Hajanona Faniry Maria</string>
+    <string name="btn_loading_faniry">⏳ Eo am-pikarakarana Faniry...</string>
+    <string name="btn_listen_faniry">▶ Hihaino ny Radio Faniry</string>
+    <string name="toast_unstable_stream">Tsy milamina ny fampitana, mamerina mampifandray...</string>
+
+    <!-- Prayers -->
+    <string name="search_hint">Hitady vavaka...</string>
+    <string name="chemin_de_croix">Lalan\'ny Hazofijaliana</string>
+    <string name="verse_of_day_prefix">Andininy ho an\'ny androany — %1$s</string>
+    <string name="no_prayer_found">Tsy nahitana vavaka ho an\'ny « %1$s »</string>
+    <string name="read_full_prayer">▼ Hamaky ny vavaka manontolo</string>
+    <string name="collapse_prayer">▲ Hampihena</string>
+
+    <string name="verse_ref">Filipiana 4:6</string>
+    <string name="verse_content">« Aza manahy na inona na inona; fa amin\'ny zavatra rehetra, amin\'ny fivavahana sy ny fifonana mbamin\'ny fisaorana, dia ampahafantaro an\'Andriamanitra ny fangatahanareo. »</string>
+
+    <string name="prayer_1_title">Rainay any an-danitra</string>
+    <string name="prayer_1_cat">Vavaka fototra</string>
+    <string name="prayer_1_text">Rainay any an-danitra, hohamasinina anie ny Anaranao,\nho tonga anie ny fanjakanao,\nho tanteraka anie ny sitraponao,\neto an-tany tahaka ny any an-danitra.\n\nOmeo anay anio ny hanina sahaza anay,\navelao ny fahotanay\ntahaka ny amelanoy izay nanao ratsy taminay,\nary aza avelanao ho azon\'ny fakam-panahy izahay,\nfa manafaha anay amin\'ny ratsy.\n\nFa Anao ny fanjakana sy ny hery ary ny voninahitra, mandrakizay.\n\nAmen.</string>
+
+    <string name="prayer_2_title">Arahaba ry Maria</string>
+    <string name="prayer_2_cat">Vavaka amin\'i Maria</string>
+    <string name="prayer_2_text">Arahaba ry Maria, feno grasiana,\nny Tompo ao aminao.\nIanao no voatso-drano amin\'ny vehivavy rehetra\nary voatso-drano i Jesoa, ny hateraky ny kibonao.\n\nMasina Maria, Renin\'Andriamanitra,\nivavaho izahay mpanota,\nanio sy amin\'ny ora hahafatesanay.\n\nAmen.</string>
+
+    <string name="prayer_3_title">Voninahitra anie ho an\'ny Ray</string>
+    <string name="prayer_3_cat">Doksolojia</string>
+    <string name="prayer_3_text">Voninahitra anie ho an\'ny Ray sy ny Zanaka sy ny Fanahy Masina,\ntahaka ny tany am-piandohana, sy ankehitriny ary mandrakizay,\namin\'ny taona rehetra tsy misy fahataperany.\n\nAmen.</string>
+
+    <string name="prayer_4_title">Fiaikena fahotana</string>
+    <string name="prayer_4_cat">Fivalozana</string>
+    <string name="prayer_4_text">Andriamanitray ô, mibebaka tokoa aho tamin\'ny nanafintohinana Anao,\nSatria tsara indrindra Ianao\nary halanao ny fahotana.\n\nManapa-kevitra mafy aho,\nnoho ny fanampian\'ny grasianao,\nhanao fivalozana ary tsy hanota intsony.\n\nJesoa Kristy Mpamonjy anay, mamindrà fo amiko.\n\nAmen.</string>
+
+    <string name="prayer_5_title">Vavaka maraina</string>
+    <string name="prayer_5_cat">Isan\'andro</string>
+    <string name="prayer_5_text">Tompo ô, amin\'ity andro vaovao omenao ahy ity,\nmisaotra Anao aho noho ny aina, ny fahasalamana ary ny fanatrehanao mahatoky.\n\nTantano ny diako, hazavao ny saiko\nary fenoy ny fiadananay ny foko.\n\nEnga anie izay rehetra hataoko anio mba hahafaly Anao.\n\nAmen.</string>
+
+    <string name="prayer_6_title">Vavaka hariva</string>
+    <string name="prayer_6_cat">Isan\'andro</string>
+    <string name="prayer_6_text">Ray any an-danitra, misaotra Anao aho tamin\'ity andro ity.\nAvelao ny fahalemeko,\narovy aho amin\'ity alina ity\nary tandrovy ny fianakaviako.\n\nAmin\'ny fanginana no anankinako ny tenako aminao.\nEnga anie ny anjelinao hiambina ny toryko.\n\nAmen.</string>
+
+    <string name="prayer_7_title">Fanehoam-pinoana</string>
+    <string name="prayer_7_cat">Virty teolojika</string>
+    <string name="prayer_7_text">Andriamanitray ô, mino mafy ny fahamarinana rehetra aho\nizay nambaranao sy ampianarin\'ny Fiangonanao anay,\nsatria tsy mety diso Ianao sady tsy mahadiso anay.\n\nAmen.</string>
+
+    <string name="prayer_8_title">Fanehoam-panantenana</string>
+    <string name="prayer_8_cat">Virty teolojika</string>
+    <string name="prayer_8_text">Andriamanitray ô, manantena amin\'ny fahatokiana mafy aho\nfa homenao ahy, noho ny ansian\'i Jesoa Kristy,\nny grasianao eto amin\'ity tontolo ity sy ny voninahitrao any amin\'ny tontolo hafa,\nsatria nampanantena Ianao ary mahatoky.\n\nAmen.</string>
+
+    <string name="prayer_9_title">Fanehoam-pitiavana</string>
+    <string name="prayer_9_cat">Virty teolojika</string>
+    <string name="prayer_9_text">Andriamanitray ô, tia Anao amin\'ny foko rehetra aho\nsy mihoatra ny zavatra rehetra,\nsatria tsara indrindra Ianao ary mendrika hotiavina indrindra.\n\nAry tia ny namako tahaka ny tenako aho noho ny fitiavako Anao.\n\nAmen.</string>
+
+    <!-- Toolbar -->
+    <string name="desc_search">Hitady</string>
+    <string name="desc_calendar">Tetiandro</string>
+    <!-- Bottom Nav -->
+    <string name="nav_prayers">Vavaka</string>
+    <string name="nav_meditation">Saintsainina</string>
+    <string name="nav_journal">Diary</string>
+    <string name="nav_reminders">Fampahatsiahivana</string>
+    <string name="nav_media">Média</string>
+
+    <!-- Timer -->
+    <string name="timer_title">Fandaharam-potoana hisaintsainana</string>
+    <string name="timer_5min">5 min</string>
+    <string name="timer_10min">10 min</string>
+    <string name="timer_15min">15 min</string>
+    <string name="timer_20min">20 min</string>
+    <string name="timer_30min">30 min</string>
+    <string name="timer_status_ready">Vonona</string>
+    <string name="timer_status_running">Eo am-pivavahana…</string>
+    <string name="timer_status_paused">Miato kely</string>
+    <string name="timer_status_finished">🙏 Amen !</string>
+    <string name="btn_timer_reset">↺ Averina</string>
+    <string name="btn_timer_start">▶ Hanomboka</string>
+    <string name="btn_timer_resume">▶ Hanohy</string>
+    <string name="btn_timer_pause">⏸ Miato</string>
+    <string name="btn_timer_finished">✓ Vita</string>
+    <string name="timer_suggestion_title">💡 Soso-kevitra hisaintsainana</string>
+    <string name="timer_suggestion_text">Atombohy amin\'ny fofonaina lalina. Vakio miadana ny salamo iray, avelao hanako ao am-ponao ny teny tsirairay. Miresaha amin\'Andriamanitra toy ny amin\'ny namana akaiky.</string>
+
+    <!-- Journal -->
+    <string name="journal_title">Teny firaketana ny vavaka</string>
+    <string name="journal_hint">Soraty eto ny tso-drano sy ny fikasanao...</string>
+    <string name="btn_journal_save">✓ Tehirizina ity lahatsoratra ity</string>
+    <string name="journal_empty_state">Hiseho eto ny vavaka nataonao</string>
+    <string name="dialog_delete_title">Fanamarinana</string>
+    <string name="dialog_delete_message">Moa azo antoka fa hovonoina ity lahatsoratra ity?</string>
+    <string name="toast_journal_saved">Voatahiry ny vavaka 🙏</string>
+    <string name="journal_date_format">dd/MM/yyyy \'amin\'\'ny\' HH:mm</string>
+
+    <!-- Reminders -->
+    <string name="reminders_title">Fandaharam-potoana fivavahana</string>
+    <string name="reminders_info">ℹ️ Ampandehano ny fampandrenesana mba hahazoana fampahatsiahivana amin\'ny ora fivavahana</string>
+    <string name="toast_notifications_disabled">Tsy mandeha ny fampandrenesana</string>
+    <string name="notif_channel_name">Fampahatsiahivana mivavaka</string>
+    <string name="notif_channel_desc">Fampandrenesana momba ny ora fivavahana</string>
+    <string name="notif_title">🙏 Fotoana hivavahana</string>
+    <string name="reminder_morning">Vavaka maraina</string>
+    <string name="reminder_angelus">Anjelisy amin\'ny mitataovovonana</string>
+    <string name="reminder_rosary">Sapile</string>
+    <string name="reminder_evening">Vavaka hariva</string>
+    <string name="reminder_bible">Vakiteny masina</string>
+    <string name="reminder_default">Vavaka</string>
+
+    <!-- Main Activity -->
+    <string name="toast_play_store">Mankany amin\'ny Play Store...</string>
+    <string name="toast_help">Sokafana ny fanampiana...</string>
+    <string name="about_developer">Mpamolavola :</string>
+    <string name="btn_close">Hidio</string>
+    <string name="btn_yes">Eny</string>
+    <string name="btn_no">Tsia</string>
+    <string name="menu_language">Fiteny</string>
+    <string name="lang_fr">Frantsay</string>
+    <string name="lang_mg">Malagasy</string>
+
+    <!-- Calendar -->
+    <string name="desc_today">Androany</string>
+    <string name="error_loading">Misy tsy fetezana ny famoahana azy</string>
+    <string name="btn_retry">Hanandrana indray</string>
+    <string name="gospel_title">📖 Evanjely androany</string>
+    <string name="day_mon">A</string>
+    <string name="day_tue">T</string>
+    <string name="day_wed">A</string>
+    <string name="day_thu">A</string>
+    <string name="day_fri">Z</string>
+    <string name="day_sat">S</string>
+    <string name="day_sun">A</string>
+
+    <string name="calendar_picker_title">Misafidy daty</string>
+    <string name="error_connexion">Tsy tontosa ny fampitahana (Andrana faha-%1$d)</string>
+    <string name="liturgy_color_green">Maitso (Fotoana tsotra)</string>
+    <string name="liturgy_color_violet">Violets (Fiaviana / Karemy)</string>
+    <string name="liturgy_color_red">Mena (Olomasina mpanandratra ny finoana / Fanahy Masina)</string>
+    <string name="liturgy_color_white">Fotsy (Fety lehibe / Fankalazana)</string>
+    <string name="liturgy_loading">Eo am-pikarohana ny angona momba ny litorjia...</string>
+    <string name="share_via">Hizara amin\'ny alalan\'ny</string>
+    <string name="share_subject">Andininy momba ny Litorjia - %1$s</string>
+    <string name="share_body_prefix">📅 *Litorjia ho an\'ny %1$s*</string>
+    <string name="share_body_rank">📍 Laharana : %1$s</string>
+    <string name="share_body_color">🎨 Loko : %1$s</string>
+    <string name="share_body_footer">Nozaraina tamin\'ny alalan\'ny fampiharana Vavaka 🙏</string>
+    <string name="loading_text">Eo am-pikarohana...</string>
+    <string name="calendar_date_pattern">EEEE d MMMM yyyy</string>
+</resources>

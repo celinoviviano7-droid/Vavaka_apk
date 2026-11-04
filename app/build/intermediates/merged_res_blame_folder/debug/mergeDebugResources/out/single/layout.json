@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.priereapp-mergeDebugResources-55:/layout/fragment_calendar.xml",
+        "source": "com.priereapp-main-58:/layout/fragment_calendar.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-mergeDebugResources-55:/layout/item_journal.xml",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-58:/layout/item_journal.xml"
+    },
+    {
+        "merged": "com.priereapp-mergeDebugResources-55:/layout/dialog_month_year_picker.xml",
+        "source": "com.priereapp-main-58:/layout/dialog_month_year_picker.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-mergeDebugResources-55:/layout/fragment_media.xml",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-58:/layout/fragment_media.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-mergeDebugResources-55:/layout/activity_main.xml",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-58:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-mergeDebugResources-55:/layout/fragment_calendar.xml",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-58:/layout/fragment_calendar.xml"
+    },
+    {
+        "merged": "com.priereapp-mergeDebugResources-55:/layout/item_journal.xml",
+        "source": "com.priereapp-main-58:/layout/item_journal.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-mergeDebugResources-55:/layout/item_reminder.xml",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-58:/layout/item_reminder.xml"
+    },
+    {
+        "merged": "com.priereapp-mergeDebugResources-55:/layout/nav_header_main.xml",
+        "source": "com.priereapp-main-58:/layout/nav_header_main.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-mergeDebugResources-55:/layout/fragment_journal.xml",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-58:/layout/fragment_journal.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-mergeDebugResources-55:/layout/fragment_timer.xml",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-58:/layout/fragment_timer.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-mergeDebugResources-55:/layout/calendar_day_layout.xml",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-58:/layout/calendar_day_layout.xml"
+    },
+    {
+        "merged": "com.priereapp-mergeDebugResources-55:/layout/activity_main.xml",
+        "source": "com.priereapp-main-58:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-mergeDebugResources-55:/layout/fragment_reminders.xml",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-58:/layout/fragment_reminders.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-mergeDebugResources-55:/layout/dialog_month_year_picker.xml",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-58:/layout/dialog_month_year_picker.xml"
+    }
+]

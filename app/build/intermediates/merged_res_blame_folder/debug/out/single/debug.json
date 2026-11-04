@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/layout_item_reminder.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/layout/item_reminder.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.priereapp-merged_res-51:/layout_activity_main.xml.flat",
+        "source": "com.priereapp-main-53:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/drawable_edit_text_background.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/drawable/edit_text_background.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/layout_item_journal.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/layout/item_journal.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/drawable_ic_timer.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/drawable/ic_timer.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/navigation_nav_graph.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/menu_bottom_nav_menu.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/drawable_circular_progress.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/drawable/circular_progress.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/drawable_ic_journal.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/drawable/ic_journal.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/layout_fragment_timer.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/layout/fragment_timer.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/drawable_ic_launcher_background.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/drawable_ic_book.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/drawable/ic_book.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/layout_activity_main.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/drawable_ic_pray.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/drawable/ic_pray.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/layout_fragment_journal.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/layout/fragment_journal.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/drawable_badge_background.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/drawable/badge_background.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/layout_fragment_reminders.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/layout/fragment_reminders.xml"
+    },
+    {
+        "merged": "com.priereapp-merged_res-51:/menu_drawer_menu.xml.flat",
+        "source": "com.priereapp-main-53:/menu/drawer_menu.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/drawable_ic_bell.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/drawable/ic_bell.xml"
+    },
+    {
+        "merged": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-merged_res-51:/color_nav_selector.xml.flat",
+        "source": "/home/ceogreen/.gradle/daemon/8.7/com.priereapp-main-53:/color/nav_selector.xml"
+    }
+]
