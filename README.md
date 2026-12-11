@@ -52,7 +52,11 @@ Et ajoutez en haut du fichier : `id 'kotlin-kapt'`
 **Notifications non reçues :** Sur Android 13+, acceptez la permission de notifications quand l'application la demande.
 
 ---
-[[ Réel demo apk](https://github.com/celinoviviano7-droid/Vavaka_apk/blob/main/R%C3%A9el_demo_apk.mp4)](https://github.com/celinoviviano7-droid/Vavaka_apk/blob/20fff2c794d23ab9f8bc9e110ee17f56ad082092/R%C3%A9el_demo_apk.mp4)
+
+Réel demo d'application android Vavaka Katolika
+https://github.com/user-attachments/assets/805a95de-e889-4f61-8a8a-5be1f62e90f8
+
+
 ---
 ## Structure du projet
 ```
