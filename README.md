@@ -52,8 +52,8 @@ Et ajoutez en haut du fichier : `id 'kotlin-kapt'`
 **Notifications non reçues :** Sur Android 13+, acceptez la permission de notifications quand l'application la demande.
 
 ---
-Réel demo apk https://github.com/celinoviviano7-droid/Vavaka_apk/blob/3e970053c70b3e53fff27b892099aa75df1f3ee7/R%C3%A9el%20demo%20apk
-```
+[ Réel demo apk](https://github.com/celinoviviano7-droid/Vavaka_apk/blob/main/R%C3%A9el_demo_apk.mp4)
+---
 ## Structure du projet
 ```
 PriereApp/
